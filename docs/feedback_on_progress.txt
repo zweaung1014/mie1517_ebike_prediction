@@ -1,0 +1,7 @@
+Good job on collecting your own data and clearly explaining the chronological split.
+For the final report, continue collecting data so the evaluation covers more independent days, 
+particularly weekends, since you have already identified that performance changes across days.
+
+For the final report, consider adding a probability calibration plot to show whether the 
+predicted availability probabilities match the observed frequencies. Report uncertainty across 
+days, since the many station-minute rows are not independent observations.
